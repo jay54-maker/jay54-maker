@@ -1,16 +1,17 @@
-## Hi there 👋
+# Jayesh Choudhary
 
-<!--
-**jay54-maker/jay54-maker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Developer building web and mobile projects with JavaScript, TypeScript and Flutter.
 
-Here are some ideas to get you started:
+## Selected projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[School Management App](https://github.com/jay54-maker/School-Management-App) — Flutter and Firebase school management project.
+
+[ExpenseIQ](https://github.com/jay54-maker/expenseiq) — expense and reimbursement management project.
+
+[Soochna Setu](https://github.com/jay54-maker/Soochna--Setu) — React and Vite project for scheme discovery and eligibility.
+
+[WanderStay](https://github.com/jay54-maker/wanderstay) — Node.js, Express and EJS accommodation listings project.
+
+[Awwaz AI](https://github.com/jay54-maker/Awwaz-AI) — MERN scaffold for an AI government-scheme assistant.
+
+See each repository for its current scope and status.
